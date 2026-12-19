@@ -1,0 +1,4 @@
+link_id,from_node,to_node,length_m,manning_n,in_offset_m,out_offset_m,shape,geom1_m,geom2_m,barrels
+C-01,J-01,J-02,60.0,0.012,0.0,0.0,CIRCULAR,0.200,0.000,1
+C-02,J-02,J-03,80.0,0.012,0.0,0.0,CIRCULAR,0.250,0.000,1
+C-03,J-03,OUT-01,75.0,0.014,0.0,0.0,RECT_OPEN,0.400,0.500,1

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sample Urban Drainage Site</name>
+    <Placemark>
+      <name>Site_Boundary</name>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              73.050000,33.700000,514.20
+              73.051600,33.700000,513.50
+              73.051600,33.700900,511.20
+              73.050000,33.700900,512.10
+              73.050000,33.700000,514.20
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Main_Storm_Trunk</name>
+      <LineString>
+        <coordinates>
+          73.050200,33.700150,514.20
+          73.050650,33.700350,513.30
+          73.051100,33.700580,512.10
+          73.051500,33.700820,510.80
+        </coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark>
+      <name>BM-01_Upstream_Inlet</name>
+      <Point>
+        <coordinates>73.050200,33.700150,514.20</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>BM-02_Detention_Outfall</name>
+      <Point>
+        <coordinates>73.051500,33.700820,510.80</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

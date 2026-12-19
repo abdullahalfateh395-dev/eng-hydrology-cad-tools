@@ -1,0 +1,6 @@
+catchment_id,area_m2,runoff_c,intensity_mm_h,slope,duration_min,outlet_node
+SUB-01,850,0.90,75,0.015,60,J-01
+SUB-02,1650,0.80,75,0.012,60,J-01
+SUB-03,2400,0.65,75,0.010,60,J-02
+SUB-04,3200,0.55,75,0.008,60,J-02
+SUB-05,4800,0.75,75,0.010,60,J-03
