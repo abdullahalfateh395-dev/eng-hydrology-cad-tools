@@ -1,0 +1,2 @@
+# Zero external third-party packages are required.
+# All CLI utilities in scripts/ use the Python 3.9+ standard library only.
